@@ -1,0 +1,29 @@
+{
+  "name": "agente-lista-precios",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Manu033/agente-lista-precios#readme",
+  "bugs": {
+    "url": "https://github.com/Manu033/agente-lista-precios/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Manu033/agente-lista-precios.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+    "dependencies": {
+    "@anthropic-ai/sdk": "^0.100.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "exceljs": "^4.4.0",
+    "express": "^5.2.1",
+    "multer": "^2.1.1",
+    "pdf-parse": "^2.4.5"
+    }
+}
